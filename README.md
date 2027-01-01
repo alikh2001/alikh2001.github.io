@@ -1,6 +1,6 @@
 # Portfolio of Divansab Harakuni
 
-Live: https://alikh2001.github.io/
+Live: https://divansab-harakuni.vercel.app/
 
 Plain HTML, CSS and JavaScript, no build step.
 
