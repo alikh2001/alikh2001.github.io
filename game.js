@@ -8,10 +8,10 @@ play.hidden = false;
 
 const canvas = box.querySelector('canvas'), c = canvas.getContext('2d');
 const scoreText = box.querySelector('.score b'), bestText = box.querySelector('.best');
-const board = box.querySelector('.board'), title = board.querySelector('h3'), text = board.querySelector('p'), start = board.querySelector('.pill i');
+const board = box.querySelector('.board'), title = board.querySelector('h3'), text = board.querySelector('p'), start = board.querySelector('.btn');
 const mute = document.getElementById('mute');
 const names = ['Git', 'HTML', 'CSS', 'JavaScript', 'React', 'Node.js', 'Express', 'SQL', 'Python', 'Django', 'PostgreSQL', 'Redis', 'Docker', 'GitHub Actions', 'Kotlin', 'Room', 'Jetpack Compose', 'Android Studio', 'Dart', 'Flutter', 'Firebase'];
-const colors = ['#7fb4ff', '#f5efe1', '#ffcf7d', '#4f7cff', '#b9d5ff'];
+const colors = ['#7fb0ff', '#ffffff', '#ff5a4f', '#2f6bff', '#b9d6ff'];
 const TALL = 40, DEEP = 13;
 
 const memory = { get: () => { try { return +localStorage.getItem('stack-best') || 0; } catch { return 0; } }, set: (v) => { try { localStorage.setItem('stack-best', v); } catch { /* private window */ } } };
@@ -93,8 +93,8 @@ function slab(x, y, w, color, name) {
   c.fillStyle = tint(color, -.38); c.beginPath(); c.moveTo(x + w, y); c.lineTo(x + w + DEEP, y - DEEP * .7); c.lineTo(x + w + DEEP, y + TALL - DEEP * .7); c.lineTo(x + w, y + TALL); c.fill();
   c.fillStyle = color; c.fillRect(x, y, w, TALL);
   if (!name) return;
-  c.font = '600 16px "Schibsted Grotesk", system-ui, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
-  if (c.measureText(name).width < w - 12) { c.fillStyle = '#10142b'; c.fillText(name, x + w / 2, y + TALL / 2 + 1); }
+  c.font = '600 16px Archivo, system-ui, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+  if (c.measureText(name).width < w - 12) { c.fillStyle = '#0b1130'; c.fillText(name, x + w / 2, y + TALL / 2 + 1); }
 }
 function draw() {
   const rise = Math.min(1, (tower.length - 1) / names.length);
@@ -105,13 +105,13 @@ function draw() {
   c.save(); c.translate((Math.random() - .5) * shake, (Math.random() - .5) * shake);
   c.strokeStyle = '#ffffff14'; c.lineWidth = 1; // a faint rule for every fifth floor
   for (let i = 0; i <= 25; i += 5) { const y = at(i) + TALL; if (y > -20 && y < H + 20) { c.beginPath(); c.moveTo(0, y); c.lineTo(W, y); c.stroke(); } }
-  c.fillStyle = '#080b1a'; c.fillRect(0, at(0) + TALL, W, H);
+  c.fillStyle = '#070b20'; c.fillRect(0, at(0) + TALL, W, H);
   tower.forEach((b, i) => { const y = at(i); if (y < H + TALL && y > -TALL * 2) slab(b.x, y + (b.land || 0) * 4, b.w, b.color, b.name); });
   for (const r of rings) { const g = (1 - r.life) * 34, y = at(r.level); c.globalAlpha = r.life; c.strokeStyle = '#fff'; c.lineWidth = 2; c.strokeRect(r.x - g, y - g * .5, r.w + g * 2, TALL + g); c.globalAlpha = 1; }
   if (block) slab(block.x, at(tower.length) - 10, block.w, block.color, block.name);
   for (const f of falling) { c.save(); c.translate(f.x + f.w / 2, at(0) - f.y + TALL / 2); c.rotate(f.spin); slab(-f.w / 2, -TALL / 2, f.w, f.color); c.restore(); }
   c.restore();
-  if (note.life > 0) { c.globalAlpha = Math.min(1, note.life * 2); c.fillStyle = '#fff'; c.font = '400 26px Newsreader, Georgia, serif'; c.textAlign = 'center'; c.fillText(note.text, W / 2, Math.max(96, at(tower.length) - 70) - (1 - note.life) * 14); c.globalAlpha = 1; }
+  if (note.life > 0) { c.globalAlpha = Math.min(1, note.life * 2); c.fillStyle = '#fff'; c.font = '800 24px Archivo, system-ui, sans-serif'; c.textAlign = 'center'; c.fillText(note.text, W / 2, Math.max(96, at(tower.length) - 70) - (1 - note.life) * 14); c.globalAlpha = 1; }
 }
 function frame(t) {
   loop = requestAnimationFrame(frame);

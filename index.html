@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Divansab Harakuni, Software Engineer</title>
 <meta name="description" content="Divansab Harakuni is a software engineer in Hubli who builds Android and web apps with Flutter, Django, Kotlin and React.">
-<meta name="theme-color" content="#0a0e20">
+<meta name="theme-color" content="#0b1130">
 <link rel="canonical" href="https://alikh2001.github.io/">
 <link rel="icon" href="img/profile.webp" type="image/webp">
 <meta property="og:type" content="website">
@@ -16,221 +16,240 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js');</script>
+<script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js', 'opening');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&family=Schibsted+Grotesk:wght@400..600&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&family=JetBrains+Mono:wght@400..700&display=swap">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-</svg>
+<a class="jump" href="#projects">Skip to projects</a>
 
 <header class="top">
-  <a class="brand" href="#home">Divansab Harakuni</a>
-  <nav aria-label="Sections">
-    <a href="#about">About</a>
-    <a href="#work">Work</a>
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="#journey">Journey</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <div class="pill">
+    <svg class="rider" viewBox="0 0 44 30" aria-hidden="true"><g class="on-road"><path class="ink" d="M9 21l7-9h9l6 9M16 12l6 9h9M24 12l4-5h4" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle class="ink" cx="8.5" cy="22" r="5.5" fill="none" stroke-width="3"/><circle class="ink" cx="33.5" cy="22" r="5.5" fill="none" stroke-width="3"/><path class="ink" d="M17 11l4-7 7 5" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g><g class="on-sea"><path class="ink fill" d="M3 17h30l9-3-7 12H8z"/><path class="ink" d="M17 16l3-9 7 6" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g><circle cx="22" cy="3.6" r="3.6" fill="#ff3b33"/></svg>
+    <a class="brand" href="#home">Divansab Harakuni</a>
+    <nav aria-label="Sections">
+      <i class="slide" aria-hidden="true"></i>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a class="wide-only" href="#resume">Resume</a>
+      <a href="#journey">Journey</a>
+      <a class="call" href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
 
 <main>
 
-  <section class="hero" id="home" aria-label="Introduction">
-    <div class="pin">
-      <div class="reel" aria-hidden="true">
-        <div class="tile"><img src="img/web-dashboard.jpg" alt=""></div>
-        <div class="tile"><img src="img/gym-home.jpg" alt=""></div>
-        <div class="tile trio"><img src="img/arogya-medicines.jpg" alt=""><img src="img/sos-3.jpg" alt=""><img src="img/arogya-vitals.jpg" alt=""></div>
-        <div class="tile"><img src="img/web-report.jpg" alt=""></div>
-        <div class="tile"><img src="img/resume-score.jpg" alt=""></div>
-        <div class="tile"><img src="img/web-tasks.jpg" alt=""></div>
-        <div class="tile duo"><img src="img/anvm-home.jpg" alt=""><img src="img/sos-ready.jpg" alt=""></div>
-        <div class="tile"><img src="img/web-attendance.jpg" alt=""></div>
-      </div>
-      <div class="hello">
-        <p>Hi, I'm Divansab Harakuni</p>
-        <h1>Software engineer for Android and web</h1>
-        <div class="acts"><a class="pill" href="#work"><span><svg><use href="#arrow"/></svg></span>See my work</a><a class="plain" href="#contact">Contact me</a></div>
-      </div>
-      <div class="card-me">
-        <img src="img/profile.webp" width="480" height="480" alt="Divansab Harakuni">
-        <p><b>ANVM Power Infra</b><br>Software Engineer<br>Hubli, India</p>
-      </div>
-    </div>
-  </section>
+  <div class="film" id="home">
+    <span class="mark" id="anvm"></span>
+    <div class="stage">
 
-  <section class="about over" id="about" aria-label="About">
-    <div class="pin">
-      <h2 class="state">I build apps that people use at work, from the <em>first screen</em> to the <em>server behind it.</em></h2>
-      <p class="more">At ANVM Power Infra I work on the company's own app, in Flutter and Django. Before that I built Android apps with Kotlin in my internship at MindMatrix.</p>
+      <section class="anvm" aria-labelledby="anvm-name">
+        <div class="told">
+          <h2 id="anvm-name">ANVM company app</h2>
+          <p class="lead">One check-in, followed from the phone to the server.</p>
+          <ol class="steps">
+            <li><h3>Flutter and Dart</h3><p>Someone checks in with a photo and a location.</p></li>
+            <li><h3>Django REST Framework</h3><p>The API checks who it is, and what that role may do.</p></li>
+            <li><h3>PostgreSQL, Redis</h3><p>The record is stored, and the cache keeps it quick.</p></li>
+            <li><h3>Docker, Caddy</h3><p>The server keeps all of it online.</p></li>
+          </ol>
+          <p class="small">I build this app at ANVM Power Infra. Screens show sample data. The code is private.</p>
+        </div>
+        <div class="shown">
+          <div class="slot">
+            <div class="rig">
+              <div class="plate server" aria-hidden="true"><b>Docker</b><i></i></div>
+              <div class="plate data" aria-hidden="true"><b>PostgreSQL</b><i></i></div>
+              <div class="plate api" aria-hidden="true"><b>Django</b><i></i></div>
+              <div class="plate app" aria-hidden="true"><b>Flutter</b><i></i></div>
+              <div class="plate screen"><img id="tour" src="img/web-dashboard.jpg" width="1800" height="1125" alt="Dashboard with attendance numbers and modules"><i aria-hidden="true"></i></div>
+            </div>
+          </div>
+          <div class="tabs" role="group" aria-label="Screens of the ANVM app">
+            <button type="button" data-img="web-dashboard" data-alt="Dashboard with attendance numbers and modules" aria-pressed="true">Dashboard</button>
+            <button type="button" data-img="web-report" data-alt="Executive report with staff numbers, alerts and project status" aria-pressed="false">Report</button>
+            <button type="button" data-img="web-attendance" data-alt="Attendance overview with photo check-ins" aria-pressed="false">Attendance</button>
+            <button type="button" data-img="web-tasks" data-alt="Task list with owners, due dates and status" aria-pressed="false">Tasks</button>
+            <button type="button" data-img="web-approvals" data-alt="Expense and purchase requests waiting for approval" aria-pressed="false">Approvals</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="hero" aria-label="Introduction">
+        <div class="quilt" aria-hidden="true"></div>
+        <img class="dive" src="img/web-dashboard.jpg" width="1800" height="1125" alt="" aria-hidden="true">
+        <div class="hero-text">
+          <div class="me">
+            <img src="img/profile.webp" width="480" height="480" alt="Divansab Harakuni">
+            <div>
+              <h1><span class="hush">Divansab Harakuni<span class="comma">, </span></span><span>Software Engineer at ANVM Power Infra</span></h1>
+              <p>I build Android and web apps with Flutter, Kotlin and React, and the Django services behind them.</p>
+            </div>
+          </div>
+          <p class="acts"><a class="btn" href="#projects">See the projects</a><a class="btn line-btn" data-cv href="Divansab_Harakuni_Resume.pdf" target="_blank" rel="noopener" type="application/pdf">My resume</a></p>
+        </div>
+        <button class="skip" type="button">Skip intro</button>
+      </section>
+
+    </div>
+  </div>
+
+  <section class="about" id="about" aria-labelledby="about-name">
+    <div class="sheet">
+      <h2 class="state" id="about-name">I build apps that people use at work, from the <em>first screen</em> to the <em>server behind it.</em></h2>
+      <p class="more-me">At ANVM Power Infra I work on the company's own app, in Flutter and Django. Before that I built Android apps with Kotlin in my internship at MindMatrix.</p>
+      <div class="hang">
+        <i class="cord" aria-hidden="true"></i>
+        <div class="tag">
+          <div class="tag-top"><img src="img/profile.webp" width="480" height="480" alt="Divansab Harakuni"><p><b>Divansab Harakuni</b>Software Engineer</p></div>
+          <dl>
+            <div><dt>Works at</dt><dd>ANVM Power Infra</dd></div>
+            <div><dt>Based in</dt><dd>Hubli, Karnataka</dd></div>
+            <div><dt>Studied</dt><dd>B.E. Computer Science, 2026</dd></div>
+            <div><dt>Builds for</dt><dd>Android and web</dd></div>
+            <div><dt>Time in Hubli</dt><dd id="tag-time">India</dd></div>
+          </dl>
+        </div>
+      </div>
       <dl class="stats">
         <div><dt>joined ANVM Power Infra as Software Engineer</dt><dd data-to="2026" data-from="2000">2026</dd></div>
-        <div><dt>projects, shown below</dt><dd data-to="4">4</dd></div>
+        <div><dt>projects on the board below</dt><dd data-to="4">4</dd></div>
         <div><dt>skills, from the screen to the server</dt><dd data-to="21">21</dd></div>
         <div><dt>CGPA in B.E. Computer Science</dt><dd data-to="7.8" data-fix="1">7.8</dd></div>
       </dl>
+    <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 52C190 8 380 4 620 38s430 44 820-14v66H0z"/></svg>
     </div>
   </section>
 
-  <section class="work over" id="work" aria-label="Work">
-    <div class="pin">
-      <header><h2>Selected work</h2><p class="count" aria-hidden="true"><b>1</b> / 7</p></header>
-      <div class="floor" aria-hidden="true"></div>
-      <figure>
-        <div class="card"><div class="face"><img src="img/web-dashboard.jpg" width="1800" height="1125" alt="ANVM app: dashboard with attendance numbers and modules"></div></div>
-        <figcaption><h3>ANVM, the dashboard</h3><p>The first screen for the managing director: who is present, who is on leave, and every module one tap away. Sample data.</p><a href="#projects" data-go="0">About this project</a></figcaption>
-      </figure>
-      <figure>
-        <div class="card"><div class="face"><img src="img/web-attendance.jpg" width="1800" height="1125" alt="ANVM app: attendance overview with photo check-ins"></div></div>
-        <figcaption><h3>ANVM, attendance</h3><p>Check-in with a photo and a GPS location, from the office or from a project site. Sample data.</p><a href="#projects" data-go="0">About this project</a></figcaption>
-      </figure>
-      <figure>
-        <div class="card"><div class="face"><img src="img/web-approvals.jpg" width="1800" height="1125" alt="ANVM app: expense and purchase requests waiting for approval"></div></div>
-        <figcaption><h3>ANVM, approvals</h3><p>Expense and purchase requests in one list, ready to approve or reject. Sample data.</p><a href="#projects" data-go="0">About this project</a></figcaption>
-      </figure>
-      <figure>
-        <div class="card"><div class="face trio"><img src="img/arogya-medicines.jpg" width="600" height="1333" alt="Arogya Sahaya: list of medicines with times"><img src="img/sos-3.jpg" width="720" height="1600" alt="Arogya Sahaya: SOS button counting down from three"><img src="img/arogya-vitals.jpg" width="600" height="1333" alt="Arogya Sahaya: vitals form and seven-day chart"></div></div>
-        <figcaption><h3>Arogya Sahaya</h3><p>An Android health app that keeps medicines and vitals on the phone, so they open without internet.</p><a href="#projects" data-go="1">About this project</a></figcaption>
-      </figure>
-      <figure>
-        <div class="card"><div class="face"><img class="tall" src="img/resume-score.jpg" width="1400" height="1148" alt="Resume analyzer with a quality score of 98 percent for a sample resume"></div></div>
-        <figcaption><h3>Resume Analyzer</h3><p>Scores a resume against a job role, then adds a written review.</p><a href="#projects" data-go="2">About this project</a></figcaption>
-      </figure>
-      <figure>
-        <div class="card"><div class="face"><img src="img/web-report.jpg" width="1800" height="1125" alt="ANVM app: executive report with staff numbers, alerts and project status"></div></div>
-        <figcaption><h3>ANVM, executive report</h3><p>Staff numbers, alerts and project status on one page. Sample data.</p><a href="#projects" data-go="0">About this project</a></figcaption>
-      </figure>
-      <figure>
-        <div class="card"><div class="face"><img src="img/gym-home.jpg" width="1400" height="875" alt="Home page of the gym membership website"></div></div>
-        <figcaption><h3>Gym membership website</h3><p>Services, plans, registration and a payment screen, built without a framework.</p><a href="#projects" data-go="3">About this project</a></figcaption>
-      </figure>
+  <section class="works" id="projects" aria-labelledby="works-name">
+    <h2 id="works-name">Four projects, one board</h2>
+    <div class="rows" role="group" aria-label="Choose a project"></div>
+    <div class="panels">
+      <article class="w0" data-short="ANVM app" data-state="Private">
+        <h3>ANVM app</h3>
+        <figure class="scene ring"><img src="img/web-dashboard.jpg" width="1800" height="1125" alt="ANVM app: dashboard with attendance numbers and modules"><img src="img/web-report.jpg" width="1800" height="1125" alt="ANVM app: executive report"><img src="img/web-attendance.jpg" width="1800" height="1125" alt="ANVM app: attendance overview with photo check-ins"><img src="img/web-tasks.jpg" width="1800" height="1125" alt="ANVM app: task list with owners and due dates"><img src="img/web-approvals.jpg" width="1800" height="1125" alt="ANVM app: requests waiting for approval"></figure>
+        <p class="what">One app for the office and every project site of a power infrastructure company.</p>
+        <p>Attendance, tasks, daily reports, leave and approvals, on Android, iPhone and the web. Screens show sample data.</p>
+        <p class="end"><span>Flutter, Django, PostgreSQL</span><a class="line" href="#anvm">See inside</a></p>
+      </article>
+      <article class="w1" data-short="Arogya Sahaya" data-state="On GitHub">
+        <h3>Arogya Sahaya</h3>
+        <figure class="scene phones"><span><img src="img/arogya-medicines.jpg" width="600" height="1333" alt="Arogya Sahaya: list of medicines with times"></span><span><img id="sos" src="img/sos-3.jpg" width="720" height="1600" alt="Arogya Sahaya: SOS button that counts down from three, with a cancel button"></span><span><img src="img/arogya-vitals.jpg" width="600" height="1333" alt="Arogya Sahaya: vitals form and seven-day chart"></span></figure>
+        <p class="what">An Android health app whose records open without internet.</p>
+        <p>Made for older people and rural users. The SOS button counts down from three, with time to cancel, then opens the dialer.</p>
+        <p class="end"><span>Kotlin, Jetpack Compose, Room</span><a class="line" href="https://github.com/alikh2001/Arogya_Sahaya_Local">Code on GitHub</a></p>
+      </article>
+      <article class="w2" data-short="Resume Analyzer" data-state="On GitHub">
+        <h3>Resume Analyzer</h3>
+        <figure class="scene paper"><div><img src="img/resume-score.jpg" width="1400" height="1148" alt="Resume analyzer with a quality score of 98 percent for a sample resume"><i aria-hidden="true"></i></div></figure>
+        <p class="what">Builds a resume, then checks it against the job you want.</p>
+        <p>The page scores length, sections and skills right in the browser. A Gemma model on Ollama adds a written review.</p>
+        <p class="end"><span>React, Node.js, Express</span><a class="line" href="https://github.com/alikh2001/Resume-Builder-and-Analyzer">Code on GitHub</a></p>
+      </article>
+      <article class="w3" data-short="Gym website" data-state="On GitHub">
+        <h3>Gym website</h3>
+        <figure class="scene wide"><img src="img/gym-home.jpg" width="1400" height="875" alt="Home page of the gym membership website"></figure>
+        <p class="what">A front-end website for joining a gym, up to the payment screen.</p>
+        <p>Pages for services, plans, registration and payment, made without a framework.</p>
+        <p class="end"><span>HTML, CSS, JavaScript</span><a class="line" href="https://github.com/alikh2001/Gym-membership-website">Code on GitHub</a></p>
+      </article>
     </div>
   </section>
 
-  <section class="projects" id="projects" aria-label="Projects">
-    <div class="pin">
-      <article>
-        <div class="say">
-          <h2>ANVM company app</h2>
-          <p class="tag">One app for the office and every project site.</p>
-          <ol>
-            <li><h3>What it covers</h3><p>Attendance, tasks, daily reports, leave and approvals for a power infrastructure company.</p></li>
-            <li><h3>What I build</h3><p>A Flutter app for Android and the web, with a Django REST API behind it. Each role signs in to its own dashboard.</p></li>
-            <li><h3>How it runs</h3><p>PostgreSQL and Redis hold the data. Docker and Caddy run it on the server.</p></li>
-          </ol>
-          <p class="stack">Flutter, Dart, Riverpod, Python, Django REST Framework, PostgreSQL, Redis, Docker</p>
-          <p class="note">Screens show sample data. The code is private.</p>
-        </div>
-        <div class="view">
-          <img src="img/web-dashboard.jpg" width="1800" height="1125" alt="Dashboard with attendance numbers and modules">
-          <img src="img/web-tasks.jpg" width="1800" height="1125" alt="Task list with owners, due dates and status">
-          <img src="img/web-attendance.jpg" width="1800" height="1125" alt="Attendance overview with photo check-ins">
-        </div>
-      </article>
-      <article>
-        <div class="say">
-          <h2>Arogya Sahaya</h2>
-          <p class="tag">Health records that open without internet.</p>
-          <ol>
-            <li><h3>Who it is for</h3><p>Older people and rural users, who cannot always count on a connection.</p></li>
-            <li><h3>What I built</h3><p>Medicines with their times, a vitals log with a seven-day chart, and a health profile. All of it stays on the phone.</p></li>
-            <li><h3>In an emergency</h3><p>The SOS button counts down from three, with time to cancel, then opens the dialer.</p></li>
-          </ol>
-          <p class="stack">Kotlin, Jetpack Compose, Room, Hilt</p>
-          <a class="pill" href="https://github.com/alikh2001/Arogya_Sahaya_Local"><span><svg><use href="#arrow"/></svg></span>Code on GitHub</a>
-        </div>
-        <div class="view phones">
-          <img src="img/arogya-medicines.jpg" width="600" height="1333" alt="List of medicines with times">
-          <img src="img/arogya-vitals.jpg" width="600" height="1333" alt="Vitals form and seven-day chart">
-          <img src="img/sos-3.jpg" id="sos" width="720" height="1600" alt="SOS button that counts down from three, with a cancel button">
-        </div>
-      </article>
-      <article>
-        <div class="say">
-          <h2>Resume Builder and Analyzer</h2>
-          <p class="tag">A second look before you send it.</p>
-          <ol>
-            <li><h3>What it does</h3><p>Builds a resume, then checks it against the job role you choose.</p></li>
-            <li><h3>What I built</h3><p>A React front end, and a Node.js and Express server that scores length, sections and skills.</p></li>
-            <li><h3>The written review</h3><p>A Gemma model adds a review in words. It runs locally on Ollama.</p></li>
-          </ol>
-          <p class="stack">React, Node.js, Express, Ollama</p>
-          <a class="pill" href="https://github.com/alikh2001/Resume-Builder-and-Analyzer"><span><svg><use href="#arrow"/></svg></span>Code on GitHub</a>
-        </div>
-        <div class="view pan"><img src="img/resume-score.jpg" width="1400" height="1148" alt="Resume analyzer with a quality score of 98 percent for a sample resume"></div>
-      </article>
-      <article>
-        <div class="say">
-          <h2>Gym Membership Website</h2>
-          <p class="tag">From the first look to the payment screen.</p>
-          <ol>
-            <li><h3>What it is</h3><p>A front-end website for joining a gym.</p></li>
-            <li><h3>What I built</h3><p>Pages for services, plans, registration and the payment screen.</p></li>
-            <li><h3>How it is made</h3><p>Plain HTML, CSS and JavaScript, without a framework.</p></li>
-          </ol>
-          <p class="stack">HTML, CSS, JavaScript</p>
-          <a class="pill" href="https://github.com/alikh2001/Gym-membership-website"><span><svg><use href="#arrow"/></svg></span>Code on GitHub</a>
-        </div>
-        <div class="view zoom"><img src="img/gym-home.jpg" width="1400" height="875" alt="Home page of the gym website"></div>
-      </article>
-      <div class="pick" role="group" aria-label="Choose a project">
-        <button type="button">ANVM</button><button type="button">Arogya</button><button type="button">Resume</button><button type="button">Gym</button>
-      </div>
-    </div>
+  <section class="earlier" id="earlier" aria-labelledby="earlier-name">
+    <h2 id="earlier-name">Earlier projects</h2>
+    <ul class="shelf">
+      <li><canvas aria-hidden="true"></canvas><h3><span class="one">E-Commerce</span> Platform</h3><div class="more"><div><p>An online store with a cart, payment and an admin dashboard.</p><p class="tools">Java, MySQL, HTML, CSS</p></div></div></li>
+      <li><canvas aria-hidden="true"></canvas><h3>Task Management System</h3><div class="more"><div><p>Tasks for a team, with live updates and filters.</p><p class="tools">Java, MySQL, CSS</p></div></div></li>
+      <li><canvas aria-hidden="true"></canvas><h3>Data Visualization Dashboard</h3><div class="more"><div><p>Charts with filters, and reports that can be exported.</p><p class="tools">HTML, CSS, MySQL</p></div></div></li>
+      <li><canvas aria-hidden="true"></canvas><h3>System Performance Monitor</h3><div class="more"><div><p>Tracks the CPU, memory and network of a computer.</p><p class="tools">C, MySQL</p></div></div></li>
+    </ul>
   </section>
 
-  <section class="skills over dome" id="skills" aria-label="Skills">
-    <div class="pin">
+  <section class="skills" id="skills" aria-labelledby="skills-name">
+    <div class="sheet">
       <header>
-        <h2>Tools I work with</h2>
-        <ul class="key" aria-hidden="true"><li class="a">Apps and web</li><li class="b">Backend and data</li><li class="c">Languages</li><li class="d">Tools</li></ul>
+        <h2 id="skills-name">Pick a project, see what it took</h2>
+        <div class="aside"><p class="hint">Or press a ball to see where I used it. You can throw them too.</p><ul class="key" aria-hidden="true"><li class="a">Apps and web</li><li class="b">Backend and data</li><li class="c">Languages</li><li class="d">Tools</li></ul><p class="also">I also know <span id="also">Java, C, MySQL, Tailwind CSS, Postman, manual testing, Selenium, Katalon Studio</span>.</p></div>
       </header>
+      <div class="plugs" role="group" aria-label="Projects"></div>
+      <canvas class="wires" aria-hidden="true"></canvas>
       <ul class="balls">
-        <li class="a">Flutter</li><li class="a">Jetpack Compose</li><li class="a">React</li><li class="a">HTML</li><li class="a">CSS</li>
-        <li class="b">Django</li><li class="b">Node.js</li><li class="b">Express</li><li class="b">PostgreSQL</li><li class="b">SQL</li><li class="b">Redis</li><li class="b">Room</li>
-        <li class="c">Dart</li><li class="c">Python</li><li class="c">Kotlin</li><li class="c">JavaScript</li>
-        <li class="d">Git</li><li class="d">GitHub Actions</li><li class="d">Docker</li><li class="d">Firebase</li><li class="d">Android Studio</li>
+        <li class="a" data-in="0">Flutter</li><li class="a" data-in="1">Jetpack Compose</li><li class="a" data-in="2">React</li><li class="a" data-in="2 3">HTML</li><li class="a" data-in="2 3">CSS</li>
+        <li class="b" data-in="0">Django</li><li class="b" data-in="2">Node.js</li><li class="b" data-in="2">Express</li><li class="b" data-in="0">PostgreSQL</li><li class="b" data-in="0 1">SQL</li><li class="b" data-in="0">Redis</li><li class="b" data-in="1">Room</li>
+        <li class="c" data-in="0">Dart</li><li class="c" data-in="0">Python</li><li class="c" data-in="1">Kotlin</li><li class="c" data-in="2 3">JavaScript</li>
+        <li class="d" data-in="0 1 2 3">Git</li><li class="d" data-in="0">GitHub Actions</li><li class="d" data-in="0">Docker</li><li class="d" data-in="0 1">Firebase</li><li class="d" data-in="1">Android Studio</li>
       </ul>
-      <button class="again" type="button">Shuffle</button>
+      <p class="hush" id="said" aria-live="polite"></p>
     </div>
   </section>
 
-  <section class="journey over dome" id="journey" aria-label="Education and experience">
-    <div class="pin">
-      <div class="dial" aria-hidden="true">
-        <svg viewBox="-260 -260 520 520"><g class="ticks"></g><path class="ring"/><path class="run"/><g class="dots"></g><g class="hand"><line x1="124" x2="180"/><circle cx="180" r="9"/></g></svg>
-        <p><b>2023</b></p>
+  <section class="shell" id="terminal" aria-labelledby="shell-name" hidden>
+    <canvas aria-hidden="true"></canvas>
+    <div class="shell-in">
+      <h2 id="shell-name">Or ask the terminal</h2>
+      <div class="tty">
+        <div class="tty-bar"><span>visitor@divansab</span><span>~/portfolio</span></div>
+        <div class="log" role="log" aria-label="Terminal output" tabindex="0"></div>
+        <form autocomplete="off"><label for="order">visitor:~$</label><input id="order" type="text" aria-label="Type a command" placeholder="help" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" maxlength="80"></form>
       </div>
-      <div class="tale">
-        <h2>Education and experience</h2>
-        <ol>
-          <li data-at="2023" data-big="2023"><p class="when">2023 to 2026</p><h3>B.E. in Computer Science and Engineering</h3><p>Smt. Kamala &amp; Sri Venkappa M. Agadi College of Engineering &amp; Technology. CGPA 7.8.</p></li>
-          <li data-at="2026.1" data-big="2026"><p class="when">February to May 2026</p><h3>Android Development Intern, MindMatrix</h3><p>Online. Android apps with Kotlin and generative AI tools. Arogya Sahaya was built in this period.</p></li>
-          <li data-at="2026.48" data-big="Now"><p class="when">June 2026 to present</p><h3>Software Engineer, ANVM Power Infra Pvt. Ltd.</h3><p>Hubli. The company's own app for Android and the web: attendance, tasks, daily reports, leave and approvals.</p></li>
-        </ol>
-      </div>
+      <div class="try" role="group" aria-label="Commands to try"><button type="button">help</button><button type="button">projects</button><button type="button">open arogya</button><button type="button">resume</button><button type="button">hack</button><button type="button">hire</button></div>
     </div>
   </section>
 
-  <section class="contact over dome" id="contact" aria-label="Contact">
-    <div class="pin">
-      <h2>Have a role or a project? <em>Write to me.</em></h2>
-      <a class="pill" href="mailto:aliharkuni7@gmail.com"><span><svg><use href="#arrow"/></svg></span>aliharkuni7@gmail.com</a>
-      <p class="links"><a href="https://www.linkedin.com/in/ali-harkuni/">LinkedIn</a><a href="https://github.com/alikh2001">GitHub</a></p>
-      <button class="play" type="button" id="play" hidden>Play a small game</button>
-      <footer><span>Divansab Harakuni</span><span id="clock">Hubli, India</span><a href="#home">Back to top</a></footer>
+  <section class="cv-part" id="resume" aria-labelledby="cv-title">
+    <div class="cv-words">
+      <h2 id="cv-title">My resume fits on one page</h2>
+      <p>Press the paper to read it, or take the PDF with you.</p>
+      <p class="acts"><a class="btn" data-cv href="Divansab_Harakuni_Resume.pdf" target="_blank" rel="noopener" type="application/pdf">View resume</a><a class="btn line-btn" href="Divansab_Harakuni_Resume.pdf" download="Divansab_Harakuni_Resume.pdf" type="application/pdf">Download PDF</a></p>
+    </div>
+    <a class="cv-paper" data-cv href="Divansab_Harakuni_Resume.pdf" target="_blank" rel="noopener" type="application/pdf" aria-label="View my resume"><img src="img/resume-page.png" width="1200" height="1696" loading="lazy" alt="The resume of Divansab Harakuni, one page"><span aria-hidden="true">View</span></a>
+  </section>
+
+  <section class="journey" id="journey" aria-labelledby="journey-name">
+    <div class="sheet">
+      <canvas class="world" aria-hidden="true"></canvas>
+      <canvas class="gauge" aria-hidden="true"></canvas>
+      <h2 id="journey-name">The ride so far</h2>
+      <ol class="stops">
+        <li><p class="year">2023</p><h3>B.E. in Computer Science and Engineering</h3><p>Smt. Kamala &amp; Sri Venkappa M. Agadi College of Engineering &amp; Technology. 2023 to 2026, CGPA&nbsp;7.8.</p></li>
+        <li><p class="year">Feb 2026</p><h3>Android Development Intern, MindMatrix</h3><p>Online, February to May 2026. Android apps with Kotlin and generative AI tools. Arogya Sahaya was built in this period.</p></li>
+        <li><p class="year">Now</p><h3>Software Engineer, ANVM Power Infra Pvt. Ltd.</h3><p>Hubli, since June 2026. The company's own app for Android, iPhone and the web: attendance, tasks, daily reports, leave and approvals.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-name">
+    <div class="ask">
+      <div>
+        <h2 id="contact-name">Hi Divansab, I have <span class="pick">a job, a project or a question</span> for you.</h2>
+        <p class="links"><a class="line" data-cv href="Divansab_Harakuni_Resume.pdf" target="_blank" rel="noopener" type="application/pdf">Resume</a><a class="line" href="https://www.linkedin.com/in/ali-harkuni/">LinkedIn</a><a class="line" href="https://github.com/alikh2001">GitHub</a><button class="line" type="button" id="play" hidden>Play a small game</button></p>
+      </div>
+      <div class="letter">
+        <dl>
+          <div><dt>To</dt><dd><span id="address">aliharkuni7@gmail.com</span><button class="line" id="copy" type="button" hidden>Copy</button></dd></div>
+          <div class="only" hidden><dt>Subject</dt><dd id="subject"></dd></div>
+          <div class="only" hidden><dt><label for="from">Your name</label></dt><dd><input id="from" type="text" autocomplete="name" maxlength="60"></dd></div>
+        </dl>
+        <p class="only" hidden id="words"></p>
+        <a class="btn" id="mail" href="mailto:aliharkuni7@gmail.com">Open in your email</a>
+      </div>
+    </div>
+    <div class="last">
+      <canvas aria-hidden="true"></canvas>
+      <div class="sign">
+        <p class="return"><span class="hush">Divansab Harakuni </span><b>will</b> <b>return</b></p>
+        <p>Maybe in your next project.</p>
+      </div>
+      <footer><span id="clock">Hubli, India</span><a class="line" href="#home">Back to top</a></footer>
     </div>
   </section>
 
 </main>
-<div class="veil" aria-hidden="true"></div>
 
 <dialog id="game" aria-labelledby="game-name">
   <header>
@@ -238,18 +257,171 @@
     <button type="button" id="mute" aria-pressed="false">Sound on</button>
     <button type="button" id="leave">Close</button>
   </header>
-  <div class="stage">
+  <div class="floor">
     <canvas tabindex="0" aria-label="Game: drop each block on the one below. Press space to drop."></canvas>
     <p class="score"><b>0</b> of 21</p>
     <p class="best"></p>
     <div class="board">
       <h3>Build the whole stack</h3>
       <p>A block slides across. Drop it on the one below. What hangs over is cut off. Click, tap or press space.</p>
-      <button class="pill" type="button"><span><svg><use href="#arrow"/></svg></span><i>Start</i></button>
+      <button class="btn" type="button">Start</button>
     </div>
   </div>
 </dialog>
+<dialog id="cv" aria-labelledby="cv-name">
+  <header class="case-bar">
+    <p>~/resume</p>
+    <div><a class="shut-it" href="Divansab_Harakuni_Resume.pdf" download="Divansab_Harakuni_Resume.pdf" type="application/pdf">Download</a><a class="line" href="Divansab_Harakuni_Resume.pdf" target="_blank" rel="noopener" type="application/pdf">Open the PDF</a><button class="shut-it" type="button" data-shut>Close</button></div>
+  </header>
+  <div class="cv-room" tabindex="0" role="region" aria-labelledby="cv-name">
+    <div class="cv-rig">
+      <section class="pane">
+        <div class="cv-me"><img src="img/profile.webp" width="480" height="480" alt=""><h2 id="cv-name">Divansab Harakuni</h2></div>
+        <p class="cv-role">Software Engineer</p>
+        <p>Software Engineer with a degree in Computer Science Engineering, building Android and web applications with Flutter, Kotlin, React and Django, and aiming for scalable, user-centric software.</p>
+        <h3>Education</h3>
+        <div class="cv-item">
+          <h4>SKSVMA College of Engineering and Technology</h4>
+          <p class="cv-when">Nov 2023 to Jun 2026</p>
+          <p>B.E. in Computer Science and Engineering, Visvesvaraya Technology University (VTU), 7.8&nbsp;CGPA</p>
+        </div>
+        <h3>Contact</h3>
+        <dl class="cv-ways">
+          <div><dt>Email</dt><dd><a class="line" href="mailto:aliharkuni7@gmail.com">aliharkuni7@gmail.com</a></dd></div>
+          <div><dt>GitHub</dt><dd><a class="line" href="https://github.com/alikh2001" target="_blank" rel="noopener">alikh2001</a></dd></div>
+          <div><dt>LinkedIn</dt><dd><a class="line" href="https://www.linkedin.com/in/ali-harkuni/" target="_blank" rel="noopener">ali-harkuni</a></dd></div>
+        </dl>
+      </section>
+      <section class="pane">
+        <h3>Work experience</h3>
+        <div class="cv-item">
+          <h4>Software Engineer, ANVM Power Infra Pvt. Ltd.</h4>
+          <p class="cv-when">Hubli, Jun 2026 to present</p>
+          <ul><li>Develop and maintain the ANVM Management System, the company's app for Android, iPhone and web.</li><li>Work on the backend with Django REST Framework, PostgreSQL, Redis and Docker.</li></ul>
+        </div>
+        <div class="cv-item">
+          <h4>Android Development Intern, MindMatrix</h4>
+          <p class="cv-when">Feb 2026 to May 2026</p>
+          <ul><li>Developed Android apps using Kotlin, Jetpack Compose, Firebase, Room and Generative AI.</li></ul>
+        </div>
+        <h3>Skills</h3>
+        <dl class="cv-skills">
+          <div><dt>Languages</dt><dd>Java, Kotlin, Dart, JavaScript, Python, C</dd></div>
+          <div><dt>Mobile</dt><dd>Android Development, Flutter, Jetpack Compose, Firebase Authentication, MVVM Architecture</dd></div>
+          <div><dt>Database</dt><dd>PostgreSQL, MySQL, SQLite, Room Database, Redis</dd></div>
+          <div><dt>Frontend</dt><dd>React.js, HTML5, CSS3, Tailwind CSS</dd></div>
+          <div><dt>Backend</dt><dd>Django REST Framework, Node.js, Express.js, REST APIs</dd></div>
+          <div><dt>Tools</dt><dd>Android Studio, Git, GitHub, Docker, Visual Studio Code, Google AI Studio, Postman, Vercel</dd></div>
+          <div><dt>Testing</dt><dd>Manual Testing, Test Case Design &amp; Execution, Defect Tracking &amp; Reporting, Selenium, Katalon Studio</dd></div>
+        </dl>
+      </section>
+      <section class="pane">
+        <h3>Projects</h3>
+        <div class="cv-item" data-case="1">
+          <h4>Arogya Sahaya Local</h4>
+          <p class="cv-when">Healthcare application</p>
+          <p class="cv-tech">Kotlin, Jetpack Compose, Room Database, Firebase Authentication, MVVM Architecture</p>
+          <ul><li>Developed a healthcare app to help elderly users manage medicines, vitals and emergencies.</li><li>Implemented offline-first storage with Room Database and secure sign-in with Firebase.</li><li>Integrated Google Sign-In and applied MVVM Architecture with Repository Pattern.</li></ul>
+        </div>
+        <div class="cv-item" data-case="3">
+          <h4>Gym membership website</h4>
+          <p class="cv-tech">HTML5, CSS3, JavaScript</p>
+          <ul><li>Developed a gym website with membership plans, a registration form and demo payment screens.</li><li>Built responsive pages for the services, the plans and the registration.</li><li>Enhanced user experience through intuitive navigation and mobile-friendly design.</li></ul>
+        </div>
+        <div class="cv-item" data-case="0">
+          <h4>ANVM Management System</h4>
+          <p class="cv-when">Company project, for Android, iPhone and web</p>
+          <p class="cv-tech">Flutter, Dart, Django REST Framework, PostgreSQL, Redis, Firebase, Docker</p>
+          <ul><li>One system for office and sites: an Android app, and a web app that installs on iPhone and computers.</li><li>Attendance with photo and location, tasks, daily reports, leave and approval requests.</li><li>Role-based access, so that each person sees only what their role allows.</li></ul>
+        </div>
+      </section>
+    </div>
+  </div>
+  <div class="cv-beam" aria-hidden="true"></div>
+  <img class="cv-base" src="img/resume-page.png" width="1200" height="1696" loading="lazy" alt="">
+</dialog>
+<script type="text/plain" id="code-sos">
+    LaunchedEffect(countdown) {
+        val value = countdown
+        if (value != null && value > 0) { delay(1000); countdown = value - 1 }
+        if (value == 0) {
+            val phone = contactPhone.ifBlank { "108" }
+            runCatching {
+                context.startActivity(Intent(Intent.ACTION_DIAL, Uri.parse("tel:$phone")))
+            }.onSuccess {
+                sosMessage = "Dialer opened for $phone. Press call to connect."
+            }.onFailure {
+                sosMessage = "Could not open dialer. Please call $phone."
+            }
+            countdown = null
+        }
+    }
+</script>
+<script type="text/plain" id="code-alarm">
+    slots.filter { it.first }.forEach { (_, slot) ->
+        val trigger = nextTime(slot.second)
+        schedule(
+            context = context,
+            requestCode = (medicine.id * 10 + slot.first.hashCode()).toInt(),
+            triggerAt = trigger,
+            channel = Constants.MEDICINE_CHANNEL_ID,
+            title = "Medicine time: ${medicine.name}",
+            body = "${slot.first} dose - ${medicine.dosage}"
+        )
+    }
+
+    private fun nextTime(time: LocalTime): Long {
+        val zone = ZoneId.systemDefault()
+        var dateTime = LocalDate.now().atTime(time)
+        if (dateTime.atZone(zone).toInstant().toEpochMilli() <= System.currentTimeMillis()) dateTime = dateTime.plusDays(1)
+        return dateTime.atZone(zone).toInstant().toEpochMilli()
+    }
+</script>
+<script type="text/plain" id="code-match">
+function calculateMatchScore(resumeText, keywords) {
+  const text = resumeText.toLowerCase();
+  let matches = 0;
+  keywords.forEach((kw) => {
+    if (text.includes(kw.toLowerCase())) {
+      matches++;
+    }
+  });
+  return (matches / keywords.length) * 100;
+}
+
+function getMissingSkills(resumeText, roleKeywords) {
+  const text = resumeText.toLowerCase();
+  return roleKeywords.filter((keyword) => !text.includes(keyword.toLowerCase()));
+}
+</script>
+<script type="text/plain" id="code-gemma">
+    const response = await fetch("http://localhost:11434/api/generate", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        model: "gemma:2b",
+        prompt: `You are a resume analyzer. Analyze the following resume:\n\n${text}\n\nBranch: ${branch}\nRole: ${role}\n\nProvide strengths, weaknesses, improvement tips, and an overall resume score out of 100 indicating how well the resume matches the role and branch.`,
+        stream: false,
+      }),
+    });
+</script>
+<script type="text/plain" id="code-menu">
+let menu = document.querySelector('#menu-icon');
+let navbar = document.querySelector('.navbar');
+menu.onclick = () =>{
+    menu.classList.toggle('bx-x');
+    navbar.classList.toggle('active');
+}
+window.onscroll = () => {
+    menu.classList.remove('bx-x');
+    navbar.classList.remove('active');
+}
+</script>
 <script src="game.js"></script>
-<script src="app.js"></script>
+<script src="ride.js"></script>
+<script src="case.js?v=2"></script>
+<script src="cv.js?v=2"></script>
+<script src="term.js?v=2"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
